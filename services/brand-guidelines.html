@@ -1,0 +1,719 @@
+<!DOCTYPE html><html lang="en" id="sp-html"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ══ SEO Meta (overwritten by JS) ═════════════════════════ -->
+  <title id="sp-meta-title">Brand Guidelines Design | Praful Rahate — Mumbai</title>
+  <meta name="description" id="sp-meta-desc" content="Brand guidelines and style guide creation in Mumbai. Comprehensive brand manual covering logo usage, colours, typography, photography, and tone of voice.">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph (overwritten by JS) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Praful Rahate">
+  <meta property="og:title" id="sp-og-title" content="Brand Guidelines Design | Praful Rahate — Mumbai">
+  <meta property="og:description" id="sp-og-desc" content="Brand guidelines and style guide creation in Mumbai. Comprehensive brand manual covering logo usage, colours, typography, photography, and tone of voice.">
+
+  <!-- ══ Fonts ═════════════════════════════════════════════════ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&amp;family=Syne:wght@400..800&amp;display=swap" rel="stylesheet">
+
+  <!-- ══ GSAP (for scroll animations) ═════════════════════════ -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script>gsap.registerPlugin(ScrollTrigger);</script>
+
+  <!-- ══ Lenis ════════════════════════════════════════════════ -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+
+  <!-- ══ Stylesheet ════════════════════════════════════════════ -->
+  <link rel="stylesheet" href="../css/service.css">
+
+  <!-- ══ Theme Script (Prevent FOUC) ══════════════════════════════ -->
+  <script>
+    if (localStorage.getItem('theme') === 'light') {
+      document.documentElement.classList.add('light-mode');
+    }
+  </script>
+</head>
+<body>
+
+<!-- ══ LOADING STATE ════════════════════════════════════════════ -->
+
+
+
+
+<!-- ══ NAVBAR ══════════════════════════════════════════════════ -->
+<header id="sp-navbar" role="banner">
+  <div style="display:flex; align-items:center; justify-content:space-between; width:100%; max-width:1300px; margin:0 auto;">
+    <!-- Logo -->
+    <a href="../index.html" class="sp-nav-logo" aria-label="Praful Rahate home">
+      <span class="sp-logo-dot"></span>
+      Praful Rahate
+    </a>
+
+    <!-- Desktop nav -->
+    <nav class="sp-nav-links" aria-label="Primary navigation">
+      <a href="../about.html">About</a>
+
+      <!-- Services mega-menu -->
+      <div class="sp-nav-services-item" id="sp-services-nav-item">
+        <button class="sp-nav-services-toggle" aria-expanded="false" id="sp-services-toggle">
+          Services
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+        </button>
+
+        <!-- Mega menu panel -->
+        <div class="sp-mega-menu" id="sp-mega-menu" role="menu">
+
+          <!-- Web Development -->
+          <div>
+            <div class="sp-mega-col-title">🌐 Web Development</div>
+            <a class="sp-mega-link" href="ecommerce-website-development.html">Ecommerce Website</a>
+            <a class="sp-mega-link" href="dynamic-website-development.html">Dynamic Website</a>
+            <a class="sp-mega-link" href="static-website-development.html">Static Website</a>
+            <a class="sp-mega-link" href="blog-website-development.html">Blog Website</a>
+            <a class="sp-mega-link" href="wordpress-development.html">WordPress</a>
+            <a class="sp-mega-link" href="shopify-development.html">Shopify</a>
+            <a class="sp-mega-link" href="website-maintenance.html">Website Maintenance</a>
+          </div>
+
+          <!-- Digital Marketing -->
+          <div>
+            <div class="sp-mega-col-title">📢 Digital Marketing</div>
+            <a class="sp-mega-link" href="google-ads-ppc.html">Google Ads &amp; PPC</a>
+            <a class="sp-mega-link" href="social-media-marketing.html">Social Media Marketing</a>
+            <a class="sp-mega-link" href="social-media-optimization.html">Social Media Optimization</a>
+            <a class="sp-mega-link" href="content-marketing.html">Content Marketing</a>
+            <div class="sp-mega-col-title" style="margin-top:16px;">🔍 SEO</div>
+            <a class="sp-mega-link" href="technical-seo.html">Technical SEO</a>
+            <a class="sp-mega-link" href="on-page-seo.html">On-Page SEO</a>
+            <a class="sp-mega-link" href="local-seo.html">Local SEO</a>
+          </div>
+
+          <!-- Design & Branding -->
+          <div>
+            <div class="sp-mega-col-title">🎨 Design</div>
+            <a class="sp-mega-link" href="ui-ux-design.html">UI/UX Design</a>
+            <a class="sp-mega-link" href="landing-page-design.html">Landing Page Design</a>
+            <a class="sp-mega-link" href="responsive-web-design.html">Responsive Web Design</a>
+            <div class="sp-mega-col-title" style="margin-top:16px;">🎭 Branding</div>
+            <a class="sp-mega-link" href="brand-identity-design.html">Brand Identity</a>
+            <a class="sp-mega-link" href="logo-design.html">Logo Design</a>
+            <a class="sp-mega-link" href="brand-guidelines.html">Brand Guidelines</a>
+          </div>
+
+          <!-- App & Business -->
+          <div>
+            <div class="sp-mega-col-title">📱 App Development</div>
+            <a class="sp-mega-link" href="android-app-development.html">Android App</a>
+            <a class="sp-mega-link" href="ios-app-development.html">iOS App</a>
+            <a class="sp-mega-link" href="react-native-development.html">React Native</a>
+            <div class="sp-mega-col-title" style="margin-top:16px;">💡 Business Solutions</div>
+            <a class="sp-mega-link" href="business-process-automation.html">Process Automation</a>
+            <a class="sp-mega-link" href="custom-business-software.html">Custom Software</a>
+            <a class="sp-mega-link" href="crm-erp-development.html">CRM &amp; ERP</a>
+          </div>
+
+        </div><!-- /sp-mega-menu -->
+      </div>
+
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#faq">FAQ</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+
+    <!-- Actions (Theme Toggle & CTA) -->
+    <div class="nav-actions" style="display: flex; align-items: center; gap: 20px;">
+      <button class="theme-toggle" aria-label="Toggle dark and light mode" style="background:none; border:none; color:#ffffff; cursor:pointer; padding:8px; display:flex; align-items:center; justify-content:center; transition:color 0.2s;">
+        <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+        <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+      </button>
+
+      <!-- CTA -->
+      <a href="../index.html#contact" class="sp-nav-cta">
+        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2
+            2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6
+            l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path>
+        </svg>
+        Schedule a Call
+      </a>
+    </div>
+
+    <!-- Hamburger -->
+    <button class="sp-hamburger" aria-label="Open navigation" id="sp-hamburger">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Mobile overlay nav -->
+<nav class="nav-overlay" aria-label="Mobile navigation" id="spNavOverlay" data-lenis-prevent="">
+  <a href="../about.html" onclick="closeMobileNav()">About Us</a>
+  <details class="mobile-nav-group">
+    <summary>Services</summary>
+    <div class="mobile-nav-group-content">
+      <details class="mobile-nav-subgroup">
+        <summary>🌐 Web Development</summary>
+        <div class="mobile-nav-links">
+          <a href="ecommerce-website-development.html" onclick="closeMobileNav()">Ecommerce Website</a>
+          <a href="dynamic-website-development.html" onclick="closeMobileNav()">Dynamic Website</a>
+          <a href="static-website-development.html" onclick="closeMobileNav()">Static Website</a>
+          <a href="blog-website-development.html" onclick="closeMobileNav()">Blog Website</a>
+          <a href="wordpress-development.html" onclick="closeMobileNav()">WordPress</a>
+          <a href="shopify-development.html" onclick="closeMobileNav()">Shopify</a>
+          <a href="website-maintenance.html" onclick="closeMobileNav()">Website Maintenance</a>
+        </div>
+      </details>
+
+      <details class="mobile-nav-subgroup">
+        <summary>📢 Digital Marketing</summary>
+        <div class="mobile-nav-links">
+          <a href="google-ads-ppc.html" onclick="closeMobileNav()">Google Ads &amp; PPC</a>
+          <a href="social-media-marketing.html" onclick="closeMobileNav()">Social Media Marketing</a>
+          <a href="social-media-optimization.html" onclick="closeMobileNav()">Social Media Optimization</a>
+          <a href="content-marketing.html" onclick="closeMobileNav()">Content Marketing</a>
+        </div>
+      </details>
+
+      <details class="mobile-nav-subgroup">
+        <summary>🔍 SEO</summary>
+        <div class="mobile-nav-links">
+          <a href="technical-seo.html" onclick="closeMobileNav()">Technical SEO</a>
+          <a href="on-page-seo.html" onclick="closeMobileNav()">On-Page SEO</a>
+          <a href="local-seo.html" onclick="closeMobileNav()">Local SEO</a>
+        </div>
+      </details>
+
+      <details class="mobile-nav-subgroup">
+        <summary>🎨 Design &amp; Branding</summary>
+        <div class="mobile-nav-links">
+          <a href="ui-ux-design.html" onclick="closeMobileNav()">UI/UX Design</a>
+          <a href="landing-page-design.html" onclick="closeMobileNav()">Landing Page Design</a>
+          <a href="responsive-web-design.html" onclick="closeMobileNav()">Responsive Web Design</a>
+          <a href="brand-identity-design.html" onclick="closeMobileNav()">Brand Identity</a>
+          <a href="logo-design.html" onclick="closeMobileNav()">Logo Design</a>
+          <a href="brand-guidelines.html" onclick="closeMobileNav()">Brand Guidelines</a>
+        </div>
+      </details>
+
+      <details class="mobile-nav-subgroup">
+        <summary>📱 App &amp; Software Dev</summary>
+        <div class="mobile-nav-links">
+          <a href="android-app-development.html" onclick="closeMobileNav()">Android App</a>
+          <a href="ios-app-development.html" onclick="closeMobileNav()">iOS App</a>
+          <a href="react-native-development.html" onclick="closeMobileNav()">React Native</a>
+          <a href="business-process-automation.html" onclick="closeMobileNav()">Process Automation</a>
+          <a href="custom-business-software.html" onclick="closeMobileNav()">Custom Software</a>
+          <a href="crm-erp-development.html" onclick="closeMobileNav()">CRM &amp; ERP</a>
+        </div>
+      </details>
+    </div>
+  </details>
+  <a href="../index.html#work" onclick="closeMobileNav()">Work</a>
+  <a href="../index.html#industries" onclick="closeMobileNav()">Industries</a>
+  <a href="../index.html#tech" onclick="closeMobileNav()">Tech Stack</a>
+  <a href="../index.html#faq" onclick="closeMobileNav()">FAQ</a>
+  <a href="../index.html#contact" onclick="closeMobileNav()">Contact</a>
+  <button class="theme-toggle" aria-label="Toggle dark and light mode" style="background:none; border:1px solid var(--border); color:var(--text); cursor:pointer; padding:12px; margin-bottom:12px; border-radius:var(--radius); display:flex; align-items:center; justify-content:center; width:100%; font-family:var(--font-heading); font-weight:600;">
+    <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none; margin-right:8px;"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+    <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right:8px;"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+    Toggle Theme
+  </button>
+  <a href="../index.html#contact" class="sp-nav-cta" onclick="closeMobileNav()">
+    Schedule a Call →
+  </a>
+</nav>
+
+<script>
+  function closeMobileNav() {
+    document.getElementById("sp-hamburger").classList.remove("open");
+    document.getElementById("spNavOverlay").classList.remove("open");
+    document.body.style.overflow = "";
+  }
+  document.addEventListener("DOMContentLoaded", () => {
+    const hamburger = document.getElementById("sp-hamburger");
+    const navOverlay = document.getElementById("spNavOverlay");
+    if (hamburger && navOverlay) {
+      hamburger.addEventListener("click", () => {
+        const isOpen = hamburger.classList.toggle("open");
+        navOverlay.classList.toggle("open");
+        document.body.style.overflow = isOpen ? "hidden" : "";
+      });
+    }
+  });
+</script>
+<!-- ══ MAIN PAGE CONTENT (injected by JS) ══════════════════════ -->
+<main id="sp-main" role="main" aria-live="polite">
+
+    <!-- ─── HERO ─────────────────────────────────────────── -->
+    <section class="sp-hero" aria-label="Brand Guidelines &amp; Style Guide — Hero">
+      <div class="sp-hero-bg" aria-hidden="true"></div>
+      <div class="sp-hero-mesh" aria-hidden="true"></div>
+
+      <div class="sp-hero-content">
+        <div class="sp-container">
+
+          <!-- Breadcrumb -->
+          <nav class="sp-breadcrumb" aria-label="Breadcrumb">
+            <a href="../index.html">Home</a>
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline>Services
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline>Brand Guidelines &amp; Style Guide
+          </svg></svg></nav>
+
+          <!-- Category pill -->
+          <span class="sp-hero-eyebrow">
+            📋 Branding
+          </span>
+
+          <!-- Headline -->
+          <h1 class="sp-hero-title">Brand Guidelines &amp; Style Guide</h1>
+          <p class="sp-hero-tagline" style="
+            font-family:'Syne',sans-serif; font-size:clamp(1.1rem,2vw,1.4rem);
+            font-weight:600; color:var(--accent-2); margin-bottom:16px; line-height:1.4;">
+            The rulebook that keeps your brand consistent everywhere
+          </p>
+          <p class="sp-hero-desc">Brand guidelines are the single document that ensures your website, social posts, packaging, and ads all look like they belong to the same company. We create clear, practical guidelines your team — and any future agency or freelancer — can actually follow.</p>
+
+          <!-- CTAs -->
+          <div class="sp-hero-actions">
+            <a href="../index.html#contact" class="sp-btn-primary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path></svg>
+              Get a Free Quote
+            </a>
+            <a href="https://wa.me/91XXXXXXXXXX" class="sp-btn-outline" target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347M12.05 2.157h-.004a9.87 9.87 0 0 0-5.031 1.378l-.361.214-3.741-.982.998 3.648-.235.374A9.86 9.86 0 0 0 2.167 12c.001 5.45 4.436 9.884 9.888 9.884 2.64 0 5.122-1.03 6.988-2.898a9.825 9.825 0 0 0 2.893-6.994c-.003-5.45-4.437-9.884-9.885-9.884"></path></svg>
+              Chat on WhatsApp
+            </a>
+          </div>
+
+          <!-- Mini stats -->
+          <div class="sp-hero-stats">
+            <div class="sp-hero-stat-item">
+              <div class="sp-hero-stat-val">5+</div>
+              <div class="sp-hero-stat-label">Years Experience</div>
+            </div>
+            <div class="sp-hero-stat-item">
+              <div class="sp-hero-stat-val">200+</div>
+              <div class="sp-hero-stat-label">Projects Delivered</div>
+            </div>
+            <div class="sp-hero-stat-item">
+              <div class="sp-hero-stat-val">100+</div>
+              <div class="sp-hero-stat-label">Happy Clients</div>
+            </div>
+            <div class="sp-hero-stat-item">
+              <div class="sp-hero-stat-val">Mumbai</div>
+              <div class="sp-hero-stat-label">Based. Serving India &amp; Beyond</div>
+            </div>
+          </div>
+
+        </div><!-- /sp-container -->
+      </div><!-- /sp-hero-content -->
+    </section>
+
+    <!-- ─── BENEFITS ──────────────────────────────────────── -->
+    <section class="sp-section" aria-label="Why you need Brand Guidelines &amp; Style Guide">
+      <div class="sp-container">
+        <div class="sp-section-header">
+          <span class="sp-eyebrow">Why It Matters</span>
+          <h2 class="sp-heading">Why You Need Brand Guidelines &amp; Style Guide</h2>
+        </div>
+        <div class="sp-benefits-grid">
+          
+      <div class="sp-benefit-card sp-reveal sp-reveal-delay-0">
+        <span class="sp-benefit-icon">✅</span>
+        <h3 class="sp-benefit-title">Consistency Everywhere</h3>
+        <p class="sp-benefit-desc">Every touchpoint — website, print, social, email — looks cohesive and professionally unified.</p>
+      </div>
+      <div class="sp-benefit-card sp-reveal sp-reveal-delay-1">
+        <span class="sp-benefit-icon">⏱️</span>
+        <h3 class="sp-benefit-title">Faster Design Decisions</h3>
+        <p class="sp-benefit-desc">When the rules are defined, every design decision becomes faster and cheaper. No more 'what colour should I use?' paralysis.</p>
+      </div>
+      <div class="sp-benefit-card sp-reveal sp-reveal-delay-2">
+        <span class="sp-benefit-icon">🤝</span>
+        <h3 class="sp-benefit-title">Agency-Ready</h3>
+        <p class="sp-benefit-desc">When you hire any agency, designer, or freelancer in the future, hand them this document. They'll produce on-brand work from day one.</p>
+      </div>
+      <div class="sp-benefit-card sp-reveal sp-reveal-delay-3">
+        <span class="sp-benefit-icon">📈</span>
+        <h3 class="sp-benefit-title">Brand Value Over Time</h3>
+        <p class="sp-benefit-desc">Consistent brands build stronger recognition. Recognition builds trust. Trust drives purchase decisions.</p>
+      </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── PROCESS ───────────────────────────────────────── -->
+    <section class="sp-section sp-section--alt" aria-label="Our process">
+      <div class="sp-container">
+        <div class="sp-section-header">
+          <span class="sp-eyebrow">How We Work</span>
+          <h2 class="sp-heading">The Process</h2>
+          <p class="sp-body">
+            A clear, transparent process so you always know where your project stands — 
+            and what comes next.
+          </p>
+        </div>
+        <div class="sp-process">
+          
+      <div class="sp-process-step sp-reveal">
+        <div class="sp-step-num-wrap">01</div>
+        <div class="sp-step-content">
+          <h3 class="sp-step-title">Asset Audit</h3>
+          <p class="sp-step-desc">Reviewing your existing brand assets — logo, colours, fonts, imagery — to understand what's been defined and what's missing.</p>
+        </div>
+      </div>
+      <div class="sp-process-step sp-reveal">
+        <div class="sp-step-num-wrap">02</div>
+        <div class="sp-step-content">
+          <h3 class="sp-step-title">Logo Usage Rules</h3>
+          <p class="sp-step-desc">Minimum sizes, clear space, acceptable backgrounds, prohibited uses — documented with visual examples.</p>
+        </div>
+      </div>
+      <div class="sp-process-step sp-reveal">
+        <div class="sp-step-num-wrap">03</div>
+        <div class="sp-step-content">
+          <h3 class="sp-step-title">Colour System</h3>
+          <p class="sp-step-desc">Primary, secondary, and neutral palettes with HEX, RGB, CMYK, and Pantone values for every colour.</p>
+        </div>
+      </div>
+      <div class="sp-process-step sp-reveal">
+        <div class="sp-step-num-wrap">04</div>
+        <div class="sp-step-content">
+          <h3 class="sp-step-title">Typography Guide</h3>
+          <p class="sp-step-desc">Heading hierarchy, body text specifications, web-safe fallbacks, and line height/spacing rules.</p>
+        </div>
+      </div>
+      <div class="sp-process-step sp-reveal">
+        <div class="sp-step-num-wrap">05</div>
+        <div class="sp-step-content">
+          <h3 class="sp-step-title">Voice &amp; Application</h3>
+          <p class="sp-step-desc">Tone of voice principles, photography style, icon style, and real-world application examples.</p>
+        </div>
+      </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── WHY PRAFUL ────────────────────────────────────── -->
+    <section class="sp-section" aria-label="Why choose Praful Rahate">
+      <div class="sp-container">
+        <div class="sp-why-grid">
+          <div>
+            <span class="sp-eyebrow">Why Choose Me</span>
+            <h2 class="sp-heading">15 Years of Getting It Right</h2>
+            <div class="sp-why-points" style="margin-top:32px;">
+              <div class="sp-why-point sp-reveal">
+                <div class="sp-why-point-icon">🎯</div>
+                <div class="sp-why-point-text">
+                  <h4>Direct Access — No Middlemen</h4>
+                  <p>You work with me, the person doing the work. No account managers. No briefings lost in translation. Faster decisions, better outcomes.</p>
+                </div>
+              </div>
+              <div class="sp-why-point sp-reveal">
+                <div class="sp-why-point-icon">💼</div>
+                <div class="sp-why-point-text">
+                  <h4>Outcome-First Approach</h4>
+                  <p>I ask about your business goals before I ask about your design preferences. The deliverable follows the outcome — not the other way around.</p>
+                </div>
+              </div>
+              <div class="sp-why-point sp-reveal">
+                <div class="sp-why-point-icon">🤝</div>
+                <div class="sp-why-point-text">
+                  <h4>Honest, Fixed-Price Quotes</h4>
+                  <p>You get a detailed quote before any work begins. No surprise invoices, no scope creep without discussion. Transparent from day one.</p>
+                </div>
+              </div>
+              <div class="sp-why-point sp-reveal">
+                <div class="sp-why-point-icon">🔧</div>
+                <div class="sp-why-point-text">
+                  <h4>30-Day Post-Launch Support</h4>
+                  <p>Every project includes 30 days of post-launch bug fixes and minor adjustments at no extra charge. You're not on your own after go-live.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Stats visual -->
+          <div class="sp-why-visual sp-reveal">
+            <div class="sp-stat-block">
+              <div class="sp-stat-block-val">5+</div>
+              <div class="sp-stat-block-label">Years of experience across 7 service areas</div>
+            </div>
+            <div class="sp-stat-block">
+              <div class="sp-stat-block-val">200+</div>
+              <div class="sp-stat-block-label">Projects delivered across India &amp; internationally</div>
+            </div>
+            <div class="sp-stat-block">
+              <div class="sp-stat-block-val">100%</div>
+              <div class="sp-stat-block-label">Fixed-price projects — no surprise invoices ever</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── TECHNOLOGIES ──────────────────────────────────── -->
+    <section class="sp-section sp-section--alt" aria-label="Technologies used">
+      <div class="sp-container">
+        <div class="sp-section-header">
+          <span class="sp-eyebrow">Tools &amp; Stack</span>
+          <h2 class="sp-heading">Technologies We Use for Brand Guidelines &amp; Style Guide</h2>
+        </div>
+        <div class="sp-tech-grid">
+          
+      <span class="sp-tech-pill">Adobe InDesign</span>
+      <span class="sp-tech-pill">Figma</span>
+      <span class="sp-tech-pill">Adobe Illustrator</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── FAQ ───────────────────────────────────────────── -->
+    
+    <section class="sp-section" aria-label="FAQ">
+      <div class="sp-container">
+        <div class="sp-section-header">
+          <span class="sp-eyebrow">FAQ</span>
+          <h2 class="sp-heading">Common Questions</h2>
+        </div>
+        <div class="sp-faq-list" role="list">
+          
+      <div class="sp-faq-item">
+        <button class="sp-faq-q" aria-expanded="false" id="sp-faq-btn-0" aria-controls="sp-faq-ans-0" onclick="spToggleFaq(this)">
+          How long are brand guidelines?
+          <span class="sp-faq-icon" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+          </span>
+        </button>
+        <div class="sp-faq-answer" id="sp-faq-ans-0" role="region" aria-labelledby="sp-faq-btn-0">
+          <div class="sp-faq-answer-inner">Typically 20–40 pages — comprehensive enough to be useful, concise enough to actually be read and followed.</div>
+        </div>
+      </div>
+      <div class="sp-faq-item">
+        <button class="sp-faq-q" aria-expanded="false" id="sp-faq-btn-1" aria-controls="sp-faq-ans-1" onclick="spToggleFaq(this)">
+          Do you include social media templates?
+          <span class="sp-faq-icon" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+          </span>
+        </button>
+        <div class="sp-faq-answer" id="sp-faq-ans-1" role="region" aria-labelledby="sp-faq-btn-1">
+          <div class="sp-faq-answer-inner">Yes, if included in scope — editable Canva or Figma templates for your most common social post formats.</div>
+        </div>
+      </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── RELATED SERVICES ──────────────────────────────── -->
+    
+    <section class="sp-section sp-section--alt" aria-label="Related services">
+      <div class="sp-container">
+        <div class="sp-section-header">
+          <span class="sp-eyebrow">Explore More</span>
+          <h2 class="sp-heading">Related Services</h2>
+        </div>
+        <div class="sp-related-grid">
+          
+        <a class="sp-related-card sp-reveal" href="brand-identity-design.html">
+          <span class="sp-related-icon">🎭</span>
+          <div class="sp-related-title">Brand Identity Design</div>
+          <div class="sp-related-cat">Branding</div>
+          <div class="sp-related-arrow">
+            Learn more
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+          </div>
+        </a>
+        <a class="sp-related-card sp-reveal" href="logo-design.html">
+          <span class="sp-related-icon">✏️</span>
+          <div class="sp-related-title">Logo Design</div>
+          <div class="sp-related-cat">Branding</div>
+          <div class="sp-related-arrow">
+            Learn more
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+          </div>
+        </a>
+        <a class="sp-related-card sp-reveal" href="social-media-marketing.html">
+          <span class="sp-related-icon">📱</span>
+          <div class="sp-related-title">Social Media Marketing</div>
+          <div class="sp-related-cat">Digital Marketing</div>
+          <div class="sp-related-arrow">
+            Learn more
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+          </div>
+        </a>
+        <a class="sp-related-card sp-reveal" href="ui-ux-design.html">
+          <span class="sp-related-icon">🎨</span>
+          <div class="sp-related-title">UI/UX Design</div>
+          <div class="sp-related-cat">Website Design</div>
+          <div class="sp-related-arrow">
+            Learn more
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+          </div>
+        </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── CTA ───────────────────────────────────────────── -->
+    <section class="sp-cta-section" aria-label="Contact CTA">
+      <div class="sp-container">
+        <span class="sp-cta-eyebrow">Ready to Start?</span>
+        <h2 class="sp-cta-heading">
+          Let's Build Something<br>
+          <span style="background:linear-gradient(135deg,var(--accent),var(--accent-2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">
+            That Works
+          </span>
+        </h2>
+        <p class="sp-cta-sub">
+          Tell us about your project. We'll get back to you within 24 hours 
+          with honest advice on the best approach.
+        </p>
+        <div class="sp-cta-actions">
+          <a href="../index.html#contact" class="sp-btn-primary">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path></svg>
+            Schedule a Free Call
+          </a>
+          <a href="mailto:hello@prafulrahate.com" class="sp-btn-outline">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+            hello@prafulrahate.com
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── FOOTER ────────────────────────────────────────── -->
+    <footer id="footer" role="contentinfo">
+      <div class="container">
+        <div class="footer-grid">
+          <!-- Brand column -->
+          <div>
+            <div class="footer-brand-name">
+              <span style="
+                  width: 8px;
+                  height: 8px;
+                  border-radius: 50%;
+                  background: var(--accent);
+                  display: inline-block;
+                "></span>
+              <span>Praful Rahate</span>
+            </div>
+            <p class="footer-tagline">
+              Independent consultant specialising in websites, apps, branding,
+              digital marketing, and business software solutions. Based in
+              Mumbai, working globally.
+            </p>
+            <div class="footer-social">
+              <a href="#" aria-label="LinkedIn" rel="noopener noreferrer" target="_blank">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                  <rect width="4" height="12" x="2" y="9"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+              </a>
+              <a href="#" aria-label="Instagram" rel="noopener noreferrer" target="_blank">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+              </a>
+              <a href="#" aria-label="Twitter / X" rel="noopener noreferrer" target="_blank">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"></path>
+                </svg>
+              </a>
+              <a href="#" aria-label="GitHub" rel="noopener noreferrer" target="_blank">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                  <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick links -->
+          <div>
+            <div class="footer-col-title">Services</div>
+            <nav class="footer-links" aria-label="Footer service links">
+              <a href="../index.html#services">Website Development</a>
+              <a href="../index.html#services">UI/UX Design</a>
+              <a href="../index.html#services">Branding</a>
+              <a href="../index.html#services">Digital Marketing</a>
+              <a href="../index.html#services">App Development</a>
+              <a href="../index.html#services">Business Solutions</a>
+              <a href="../index.html#services">SEO</a>
+            </nav>
+          </div>
+
+          <!-- Site links -->
+          <div>
+            <div class="footer-col-title">Navigate</div>
+            <nav class="footer-links" aria-label="Footer navigation">
+              <a href="../index.html#hero">Home</a>
+              <a href="../about.html">About Us</a>
+              <a href="../index.html#work">Work</a>
+              <a href="../index.html#industries">Industries</a>
+              <a href="../index.html#tech">Tech Stack</a>
+              <a href="../index.html#faq">FAQ</a>
+              <a href="../index.html#contact">Contact</a>
+            </nav>
+          </div>
+
+          <!-- Contact -->
+          <div>
+            <div class="footer-col-title">Get in Touch</div>
+            <div class="footer-contact-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              Mumbai, Maharashtra, India
+            </div>
+            <div class="footer-contact-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2
+              2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6
+              l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path>
+              </svg>
+              <a href="tel:+91XXXXXXXXXX">+91-XXXXXXXXXX</a>
+            </div>
+            <div class="footer-contact-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <a href="mailto:hello@prafulrahate.com">hello@prafulrahate.com</a>
+            </div>
+          </div>
+        </div>
+        <!-- /footer-grid -->
+
+        <div class="footer-bottom">
+          <p class="footer-copy">© 2026 Praful Rahate. All rights reserved.</p>
+          <p class="footer-made">Made with ♥ in India 🇮🇳</p>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+<!-- ══ WHATSAPP FLOAT ══════════════════════════════════════════ -->
+<a href="https://wa.me/91XXXXXXXXXX" class="sp-whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+  <div class="sp-whatsapp-pulse" aria-hidden="true"></div>
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"></path>
+  </svg>
+</a>
+
+<!-- ══ SCRIPTS ══════════════════════════════════════════════════ -->
+<script src="../js/services-data.js"></script>
+
+
+<script src="../js/theme.js"></script>
+
+
+<script src="../js/config.js"></script><script src="../js/service-client.js"></script></body></html>

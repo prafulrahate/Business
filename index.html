@@ -1,0 +1,2482 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- ══ SEO Meta ════════════════════════════════════════════════ -->
+    <title>
+      Praful Rahate — Web Development, Design & Digital Marketing Consultant
+    </title>
+    <meta
+      name="description"
+      content="Praful Rahate is an independent consultant with 15+ years of experience in Website Development, UI/UX Design, Branding, Digital Marketing, App Development, Business Solutions & SEO. Based in Mumbai, serving clients across India."
+    />
+    <meta
+      name="keywords"
+      content="web developer Mumbai, website designer, digital marketing consultant India, app development, branding, SEO consultant, business solutions, Praful Rahate"
+    />
+    <link rel="canonical" href="https://prafulrahate.com/" />
+
+    <!-- ══ Open Graph ═══════════════════════════════════════════════ -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://prafulrahate.com/" />
+    <meta
+      property="og:title"
+      content="Praful Rahate — Web & Digital Consultant"
+    />
+    <meta
+      property="og:description"
+      content="15 years of building digital products that perform. Website Development, Design, Branding, Digital Marketing, App Development & SEO."
+    />
+    <meta
+      property="og:image"
+      content="https://prafulrahate.com/assets/og-image.jpg"
+    />
+    <!-- [TODO] real OG image -->
+    <meta property="og:site_name" content="Praful Rahate" />
+
+    <!-- ══ Twitter Card ═════════════════════════════════════════════ -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Praful Rahate — Web & Digital Consultant"
+    />
+    <meta
+      name="twitter:description"
+      content="15 years of building digital products that perform."
+    />
+    <meta
+      name="twitter:image"
+      content="https://prafulrahate.com/assets/og-image.jpg"
+    />
+
+    <!-- ══ Fonts ════════════════════════════════════════════════════ -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Syne:wght@600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ══ Libraries ════════════════════════════════════════════════ -->
+    <!-- GSAP + ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script>
+      gsap.registerPlugin(ScrollTrigger);
+    </script>
+
+    <!-- Lenis smooth scroll -->
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+
+    <!-- ══ Stylesheet ════════════════════════════════════════════════ -->
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- ══ Theme Script (Prevent FOUC) ══════════════════════════════ -->
+    <script>
+      if (localStorage.getItem('theme') === 'light') {
+        document.documentElement.classList.add('light-mode');
+      }
+    </script>
+
+    <!-- ══ Favicon placeholder ══════════════════════════════════════ -->
+    <!-- [TODO] add /assets/favicon.ico -->
+  </head>
+  <body>
+    <!-- ══════════════════════════════════════════════════════════════
+  PAGE LOADER
+══════════════════════════════════════════════════════════════════ -->
+    <div class="page-loader" id="pageLoader">
+      <div class="loader-text">
+        <span data-config="businessName">Praful Rahate</span>
+      </div>
+      <div class="loader-bar"></div>
+    </div>
+
+    <!-- ══════════════════════════════════════════════════════════════
+  NAVBAR
+══════════════════════════════════════════════════════════════════ -->
+    <header id="navbar" role="banner">
+      <!-- Logo -->
+      <a href="#hero" class="nav-logo" aria-label="Praful Rahate home">
+        <span class="logo-dot"></span>
+        <span data-config="businessName">Praful Rahate</span>
+      </a>
+
+      <!-- Desktop nav -->
+      <nav class="nav-links" aria-label="Primary navigation">
+        <!-- Services mega-menu trigger -->
+        <div class="nav-services-item" id="navServicesItem">
+          <button
+            class="nav-services-toggle"
+            id="navServicesToggle"
+            aria-expanded="false"
+          >
+            Services
+            <svg
+              width="11"
+              height="11"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <polyline points="6 9 12 15 18 9" />
+            </svg>
+          </button>
+
+          <!-- Mega-menu panel -->
+          <div class="nav-mega-menu" id="navMegaMenu" role="menu">
+            <!-- Col 1: Web Development -->
+            <div class="mega-col">
+              <div class="mega-col-title">🌐 Web Development</div>
+              <a
+                class="mega-link"
+                href="services/ecommerce-website-development.html"
+                >Ecommerce Website</a
+              >
+              <a
+                class="mega-link"
+                href="services/dynamic-website-development.html"
+                >Dynamic Website</a
+              >
+              <a
+                class="mega-link"
+                href="services/static-website-development.html"
+                >Static Website</a
+              >
+              <a
+                class="mega-link"
+                href="services/blog-website-development.html"
+                >Blog Website</a
+              >
+              <a
+                class="mega-link"
+                href="services/wordpress-development.html"
+                >WordPress</a
+              >
+              <a class="mega-link" href="services/shopify-development.html"
+                >Shopify</a
+              >
+              <a class="mega-link" href="services/website-maintenance.html"
+                >Website Maintenance</a
+              >
+            </div>
+
+            <!-- Col 2: Digital Marketing + SEO -->
+            <div class="mega-col">
+              <div class="mega-col-title">📢 Digital Marketing</div>
+              <a class="mega-link" href="services/google-ads-ppc.html"
+                >Google Ads &amp; PPC</a
+              >
+              <a
+                class="mega-link"
+                href="services/social-media-marketing.html"
+                >Social Media Marketing</a
+              >
+              <a
+                class="mega-link"
+                href="services/social-media-optimization.html"
+                >Social Media Optimization</a
+              >
+              <a class="mega-link" href="services/content-marketing.html"
+                >Content Marketing</a
+              >
+              <div class="mega-col-title" style="margin-top: 14px">🔍 SEO</div>
+              <a class="mega-link" href="services/technical-seo.html"
+                >Technical SEO</a
+              >
+              <a class="mega-link" href="services/on-page-seo.html"
+                >On-Page SEO</a
+              >
+              <a class="mega-link" href="services/local-seo.html"
+                >Local SEO</a
+              >
+            </div>
+
+            <!-- Col 3: Design + Branding -->
+            <div class="mega-col">
+              <div class="mega-col-title">🎨 Design</div>
+              <a class="mega-link" href="services/ui-ux-design.html"
+                >UI/UX Design</a
+              >
+              <a class="mega-link" href="services/landing-page-design.html"
+                >Landing Page Design</a
+              >
+              <a
+                class="mega-link"
+                href="services/responsive-web-design.html"
+                >Responsive Web Design</a
+              >
+              <div class="mega-col-title" style="margin-top: 14px">
+                🎭 Branding
+              </div>
+              <a
+                class="mega-link"
+                href="services/brand-identity-design.html"
+                >Brand Identity</a
+              >
+              <a class="mega-link" href="services/logo-design.html"
+                >Logo Design</a
+              >
+              <a class="mega-link" href="services/brand-guidelines.html"
+                >Brand Guidelines</a
+              >
+            </div>
+
+            <!-- Col 4: App Dev + Business Solutions -->
+            <div class="mega-col">
+              <div class="mega-col-title">📱 App Development</div>
+              <a
+                class="mega-link"
+                href="services/android-app-development.html"
+                >Android App</a
+              >
+              <a class="mega-link" href="services/ios-app-development.html"
+                >iOS App</a
+              >
+              <a
+                class="mega-link"
+                href="services/react-native-development.html"
+                >React Native</a
+              >
+              <div class="mega-col-title" style="margin-top: 14px">
+                💡 Business Solutions
+              </div>
+              <a
+                class="mega-link"
+                href="services/business-process-automation.html"
+                >Process Automation</a
+              >
+              <a
+                class="mega-link"
+                href="services/custom-business-software.html"
+                >Custom Software</a
+              >
+              <a class="mega-link" href="services/crm-erp-development.html"
+                >CRM &amp; ERP</a
+              >
+            </div>
+          </div>
+          <!-- /nav-mega-menu -->
+        </div>
+        <!-- /nav-services-item -->
+
+        <a href="about.html">About</a>
+        <a href="#work">Work</a>
+        <a href="#industries">Industries</a>
+        <a href="#tech">Tech Stack</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <!-- Actions (Theme Toggle & CTA) -->
+      <div class="nav-actions" style="display: flex; align-items: center; gap: 20px;">
+        <button class="theme-toggle" aria-label="Toggle dark and light mode" style="background:none; border:none; color:#ffffff; cursor:pointer; padding:8px; display:flex; align-items:center; justify-content:center; transition:color 0.2s;">
+          <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+
+        <!-- CTA -->
+        <a href="#contact" class="nav-cta" data-config="scheduleCall">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="15"
+            height="15"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path
+              d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2
+          2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6
+          l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"
+            />
+          </svg>
+          Schedule a Call
+        </a>
+      </div>
+
+      <!-- Hamburger -->
+      <button
+        class="nav-hamburger"
+        aria-label="Open navigation"
+        aria-expanded="false"
+        id="navHamburger"
+      >
+        <span></span><span></span><span></span>
+      </button>
+    </header>
+
+    <!-- Mobile overlay nav -->
+    <nav class="nav-overlay" aria-label="Mobile navigation" id="navOverlay" data-lenis-prevent>
+      <a href="about.html" onclick="closeMobileNav()">About Us</a>
+      <details class="mobile-nav-group">
+        <summary>Services</summary>
+        <div class="mobile-nav-group-content">
+          <details class="mobile-nav-subgroup">
+            <summary>🌐 Web Development</summary>
+            <div class="mobile-nav-links">
+              <a href="services/ecommerce-website-development.html" onclick="closeMobileNav()">Ecommerce Website</a>
+              <a href="services/dynamic-website-development.html" onclick="closeMobileNav()">Dynamic Website</a>
+              <a href="services/static-website-development.html" onclick="closeMobileNav()">Static Website</a>
+              <a href="services/blog-website-development.html" onclick="closeMobileNav()">Blog Website</a>
+              <a href="services/wordpress-development.html" onclick="closeMobileNav()">WordPress</a>
+              <a href="services/shopify-development.html" onclick="closeMobileNav()">Shopify</a>
+              <a href="services/website-maintenance.html" onclick="closeMobileNav()">Website Maintenance</a>
+            </div>
+          </details>
+
+          <details class="mobile-nav-subgroup">
+            <summary>📢 Digital Marketing</summary>
+            <div class="mobile-nav-links">
+              <a href="services/google-ads-ppc.html" onclick="closeMobileNav()">Google Ads &amp; PPC</a>
+              <a href="services/social-media-marketing.html" onclick="closeMobileNav()">Social Media Marketing</a>
+              <a href="services/social-media-optimization.html" onclick="closeMobileNav()">Social Media Optimization</a>
+              <a href="services/content-marketing.html" onclick="closeMobileNav()">Content Marketing</a>
+            </div>
+          </details>
+
+          <details class="mobile-nav-subgroup">
+            <summary>🔍 SEO</summary>
+            <div class="mobile-nav-links">
+              <a href="services/technical-seo.html" onclick="closeMobileNav()">Technical SEO</a>
+              <a href="services/on-page-seo.html" onclick="closeMobileNav()">On-Page SEO</a>
+              <a href="services/local-seo.html" onclick="closeMobileNav()">Local SEO</a>
+            </div>
+          </details>
+
+          <details class="mobile-nav-subgroup">
+            <summary>🎨 Design &amp; Branding</summary>
+            <div class="mobile-nav-links">
+              <a href="services/ui-ux-design.html" onclick="closeMobileNav()">UI/UX Design</a>
+              <a href="services/landing-page-design.html" onclick="closeMobileNav()">Landing Page Design</a>
+              <a href="services/responsive-web-design.html" onclick="closeMobileNav()">Responsive Web Design</a>
+              <a href="services/brand-identity-design.html" onclick="closeMobileNav()">Brand Identity</a>
+              <a href="services/logo-design.html" onclick="closeMobileNav()">Logo Design</a>
+              <a href="services/brand-guidelines.html" onclick="closeMobileNav()">Brand Guidelines</a>
+            </div>
+          </details>
+
+          <details class="mobile-nav-subgroup">
+            <summary>📱 App &amp; Software Dev</summary>
+            <div class="mobile-nav-links">
+              <a href="services/android-app-development.html" onclick="closeMobileNav()">Android App</a>
+              <a href="services/ios-app-development.html" onclick="closeMobileNav()">iOS App</a>
+              <a href="services/react-native-development.html" onclick="closeMobileNav()">React Native</a>
+              <a href="services/business-process-automation.html" onclick="closeMobileNav()">Process Automation</a>
+              <a href="services/custom-business-software.html" onclick="closeMobileNav()">Custom Software</a>
+              <a href="services/crm-erp-development.html" onclick="closeMobileNav()">CRM &amp; ERP</a>
+            </div>
+          </details>
+        </div>
+      </details>
+      <a href="#work" onclick="closeMobileNav()">Work</a>
+      <a href="#industries" onclick="closeMobileNav()">Industries</a>
+      <a href="#tech" onclick="closeMobileNav()">Tech Stack</a>
+      <a href="#faq" onclick="closeMobileNav()">FAQ</a>
+      <a href="#contact" onclick="closeMobileNav()">Contact</a>
+      <button class="theme-toggle" aria-label="Toggle dark and light mode" style="background:none; border:1px solid var(--border); color:var(--text); cursor:pointer; padding:12px; margin-bottom:12px; border-radius:var(--radius); display:flex; align-items:center; justify-content:center; width:100%; font-family:var(--font-heading); font-weight:600;">
+        <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none; margin-right:8px;"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+        <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right:8px;"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        Toggle Theme
+      </button>
+      <a
+        href="#contact"
+        class="nav-cta"
+        data-config="scheduleCall"
+        onclick="closeMobileNav()"
+      >
+        Schedule a Call →
+      </a>
+    </nav>
+    <script>
+      function closeMobileNav() {
+        document.getElementById("navHamburger").classList.remove("open");
+        document.getElementById("navOverlay").classList.remove("open");
+        document.body.style.overflow = "";
+      }
+      document.addEventListener("DOMContentLoaded", () => {
+        const hamburger = document.getElementById("navHamburger");
+        const navOverlay = document.getElementById("navOverlay");
+        if (hamburger && navOverlay) {
+          hamburger.addEventListener("click", () => {
+            const isOpen = hamburger.classList.toggle("open");
+            navOverlay.classList.toggle("open");
+            document.body.style.overflow = isOpen ? "hidden" : "";
+          });
+        }
+      });
+    </script>
+
+    <!-- ══════════════════════════════════════════════════════════════
+  HERO SECTION
+══════════════════════════════════════════════════════════════════ -->
+    <section id="hero" aria-label="Hero" class="hero-professional">
+      <div id="hero-vanta" style="position:absolute; inset:0; z-index:0; pointer-events:none;"></div>
+      <div class="hero-overlay"></div>
+      
+      <div class="container">
+        <div class="hero-content-wrapper">
+          <p class="hero-eyebrow">
+            Digital Agency &amp; Software Team · 5+ Years Experience · Mumbai, India
+          </p>
+
+          <h1 class="hero-headline">
+            <span class="line"><span>Your <span class="hero-text-loop-wrap"><span class="hero-text-loop" id="heroTextLoop">Ideas.</span></span></span></span>
+            <span class="line"><span class="text-accent">Our Craft.</span></span>
+          </h1>
+
+          <p class="hero-sub">
+            We solve business problems by crafting custom software, websites, and digital strategies that reduce effort and drive growth. 5+ years of shipping successful products.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#contact" class="btn-primary" data-config="scheduleCall">
+              Let's Work Together
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="#work" class="btn-outline">
+              See Our Work
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 19V5M5 12l7 7 7-7" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════════
+  SERVICES SECTION
+══════════════════════════════════════════════════════════════════ -->
+    <section id="services" aria-label="Our Expertise">
+      <!-- Section header -->
+      <div class="container section" style="padding-bottom: 0">
+        <div class="services-header section-reveal-heading">
+          <p class="eyebrow">Our Expertise</p>
+          <h2 class="heading-xl">What We Do Best</h2>
+          <p class="body-lg">
+            From idea to launch — we combine strategy, design, and technology to
+            build digital products that attract customers and drive growth.
+          </p>
+        </div>
+      </div>
+
+      <!-- Desktop: horizontal-scroll pinned panels -->
+      <div class="services-scroll-container" id="servicesScrollContainer">
+        <div class="services-sticky">
+          <div class="services-track" id="servicesTrack">
+            <!-- Panel 1: Website Development -->
+            <div class="service-panel">
+              <div class="service-panel-video">
+                <!--
+              [TODO] Replace data-src with a looping dark workspace / coding video.
+              Using Pexels free embed as placeholder.
+            -->
+                <video
+                  muted
+                  loop
+                  playsinline
+                  preload="none"
+                  data-src="https://www.pexels.com/download/video/1933239/?fps=25.0&h=1080&w=1920"
+                ></video>
+              </div>
+              <div class="service-panel-overlay"></div>
+              <div class="service-panel-content">
+                <div class="service-number">01</div>
+                <h3>Website Development</h3>
+                <p>
+                  I build fast, scalable, and SEO-ready websites using modern
+                  technologies. Whether it's a corporate site, e-commerce store,
+                  or custom web app — every project is hand-crafted for
+                  performance and results.
+                </p>
+                <div class="service-tags">
+                  <span class="service-tag">Custom Web Apps</span>
+                  <span class="service-tag">E-Commerce (Shopify)</span>
+                  <span class="service-tag">WordPress</span>
+                  <span class="service-tag">Static Websites</span>
+                  <span class="service-tag">Web Maintenance</span>
+                </div>
+              </div>
+              <div class="service-panel-image">
+                <img
+                  src="assets/img/services/service_web_dev_1786951428627.jpg"
+                  alt="Website Development"
+                />
+              </div>
+            </div>
+
+            <!-- Panel 2: Website Design / UI-UX -->
+            <div class="service-panel">
+              <div class="service-panel-video">
+                <video
+                  muted
+                  loop
+                  playsinline
+                  preload="none"
+                  data-src="https://www.pexels.com/download/video/3936481/?fps=25.0&h=1080&w=1920"
+                ></video>
+              </div>
+              <div class="service-panel-overlay"></div>
+              <div class="service-panel-content">
+                <div class="service-number">02</div>
+                <h3>Website Design &amp; UI/UX</h3>
+                <p>
+                  Design is how it works, not just how it looks. I craft
+                  interfaces that guide users toward action — clean, purposeful,
+                  and delightful to interact with on any device.
+                </p>
+                <div class="service-tags">
+                  <span class="service-tag">UI/UX Design</span>
+                  <span class="service-tag">Wireframing</span>
+                  <span class="service-tag">Prototyping</span>
+                  <span class="service-tag">Responsive Design</span>
+                  <span class="service-tag">Design Systems</span>
+                </div>
+              </div>
+              <div class="service-panel-image">
+                <img
+                  src="assets/img/services/service_ui_ux_1786951446803.jpg"
+                  alt="Website Design & UI/UX"
+                />
+              </div>
+            </div>
+
+            <!-- Panel 3: Branding -->
+            <div class="service-panel">
+              <div class="service-panel-video">
+                <video
+                  muted
+                  loop
+                  playsinline
+                  preload="none"
+                  data-src="https://www.pexels.com/download/video/8068480/?fps=25.0&h=1080&w=1920"
+                ></video>
+              </div>
+              <div class="service-panel-overlay"></div>
+              <div class="service-panel-content">
+                <div class="service-number">03</div>
+                <h3>Branding</h3>
+                <p>
+                  Your brand is the first impression you make — and the reason
+                  customers come back. I build cohesive visual identities that
+                  communicate who you are and why you're different.
+                </p>
+                <div class="service-tags">
+                  <span class="service-tag">Logo Design</span>
+                  <span class="service-tag">Brand Identity</span>
+                  <span class="service-tag">Brand Guidelines</span>
+                  <span class="service-tag">Social Media Kit</span>
+                  <span class="service-tag">Marketing Collateral</span>
+                </div>
+              </div>
+              <div class="service-panel-image">
+                <img
+                  src="assets/img/services/service_branding_1786951496562.jpg"
+                  alt="Branding"
+                />
+              </div>
+            </div>
+
+            <!-- Panel 4: Digital Marketing -->
+            <div class="service-panel">
+              <div class="service-panel-video">
+                <video
+                  muted
+                  loop
+                  playsinline
+                  preload="none"
+                  data-src="https://www.pexels.com/download/video/7988034/?fps=25.0&h=1080&w=1920"
+                ></video>
+              </div>
+              <div class="service-panel-overlay"></div>
+              <div class="service-panel-content">
+                <div class="service-number">04</div>
+                <h3>Digital Marketing</h3>
+                <p>
+                  I design and manage campaigns that reach the right audience at
+                  the right moment. From Google Ads to social media, every rupee
+                  of your budget is working toward measurable results.
+                </p>
+                <div class="service-tags">
+                  <span class="service-tag">Google Ads (PPC)</span>
+                  <span class="service-tag">Social Media Marketing</span>
+                  <span class="service-tag">Content Strategy</span>
+                  <span class="service-tag">Email Marketing</span>
+                  <span class="service-tag">Analytics &amp; Reporting</span>
+                </div>
+              </div>
+              <div class="service-panel-image">
+                <img
+                  src="assets/img/services/service_digital_marketing_1786951526757.jpg"
+                  alt="Digital Marketing"
+                />
+              </div>
+            </div>
+
+            <!-- Panel 5: App Development -->
+            <div class="service-panel">
+              <div class="service-panel-video">
+                <video
+                  muted
+                  loop
+                  playsinline
+                  preload="none"
+                  data-src="https://www.pexels.com/download/video/4065954/?fps=25.0&h=1080&w=1920"
+                ></video>
+              </div>
+              <div class="service-panel-overlay"></div>
+              <div class="service-panel-content">
+                <div class="service-number">05</div>
+                <h3>App Development</h3>
+                <p>
+                  Mobile apps that your customers actually use. I build
+                  cross-platform and native apps for iOS and Android —
+                  performance-focused, intuitive, and ready to scale.
+                </p>
+                <div class="service-tags">
+                  <span class="service-tag">iOS &amp; Android</span>
+                  <span class="service-tag">React Native / Flutter</span>
+                  <span class="service-tag">MVP Development</span>
+                  <span class="service-tag">App Store Deployment</span>
+                  <span class="service-tag">Maintenance &amp; Updates</span>
+                </div>
+              </div>
+              <div class="service-panel-image">
+                <img
+                  src="assets/img/services/service_app_dev_1786951659290.jpg"
+                  alt="App Development"
+                />
+              </div>
+            </div>
+
+            <!-- Panel 6: Business Development Solutions -->
+            <div class="service-panel">
+              <div class="service-panel-video">
+                <video
+                  muted
+                  loop
+                  playsinline
+                  preload="none"
+                  data-src="https://www.pexels.com/download/video/3205088/?fps=25.0&h=1080&w=1920"
+                ></video>
+              </div>
+              <div class="service-panel-overlay"></div>
+              <div class="service-panel-content">
+                <div class="service-number">06</div>
+                <h3>Business Development Solutions</h3>
+                <p>
+                  Every business has inefficiencies that cost time and money. I
+                  identify those problems and build custom software tools that
+                  automate workflows, reduce manual effort, and accelerate
+                  growth.
+                </p>
+                <div class="service-tags">
+                  <span class="service-tag">Process Automation</span>
+                  <span class="service-tag">Custom Business Tools</span>
+                  <span class="service-tag">CRM &amp; ERP Systems</span>
+                  <span class="service-tag">Workflow Optimization</span>
+                  <span class="service-tag">Growth Strategy</span>
+                </div>
+              </div>
+              <div class="service-panel-image">
+                <img
+                  src="assets/img/services/service_business_solutions_1786951913164.jpg"
+                  alt="Business Development Solutions"
+                />
+              </div>
+            </div>
+
+            <!-- Panel 7: SEO -->
+            <div class="service-panel">
+              <div class="service-panel-video">
+                <video
+                  muted
+                  loop
+                  playsinline
+                  preload="none"
+                  data-src="https://www.pexels.com/download/video/8388441/?fps=25.0&h=1080&w=1920"
+                ></video>
+              </div>
+              <div class="service-panel-overlay"></div>
+              <div class="service-panel-content">
+                <div class="service-number">07</div>
+                <h3>SEO</h3>
+                <p>
+                  Ranking on Google isn't luck — it's strategy and consistency.
+                  I combine technical SEO, quality content, and authoritative
+                  link-building to get your business found by the right people.
+                </p>
+                <div class="service-tags">
+                  <span class="service-tag">Technical SEO</span>
+                  <span class="service-tag">On-Page Optimization</span>
+                  <span class="service-tag">Local SEO</span>
+                  <span class="service-tag">Keyword Research</span>
+                  <span class="service-tag">Monthly Reports</span>
+                </div>
+              </div>
+              <div class="service-panel-image">
+                <img
+                  src="assets/img/services/service_seo_1786952074027.jpg"
+                  alt="SEO"
+                />
+              </div>
+            </div>
+          </div>
+          <!-- /services-track -->
+        </div>
+        <!-- /services-sticky -->
+
+        <!-- Progress dots -->
+        <div class="services-progress">
+          <div class="services-progress-dot active"></div>
+          <div class="services-progress-dot"></div>
+          <div class="services-progress-dot"></div>
+          <div class="services-progress-dot"></div>
+          <div class="services-progress-dot"></div>
+          <div class="services-progress-dot"></div>
+          <div class="services-progress-dot"></div>
+        </div>
+      </div>
+      <!-- /services-scroll-container -->
+
+      <!-- Mobile fallback: vertical cards -->
+      <div
+        class="services-mobile container"
+        style="padding-top: 0; padding-bottom: 60px"
+      >
+        <div class="service-card-mobile reveal-up">
+          <div
+            class="service-number"
+            style="font-size: 3rem; color: rgba(124, 106, 247, 0.15)"
+          >
+            01
+          </div>
+          <h3>Website Development</h3>
+          <p>
+            Fast, scalable, and SEO-ready websites — from corporate sites to
+            full custom web apps. Built for performance and real results.
+          </p>
+          <div class="service-tags">
+            <span class="service-tag">E-Commerce</span>
+            <span class="service-tag">WordPress</span>
+            <span class="service-tag">Custom Web Apps</span>
+          </div>
+        </div>
+        <div class="service-card-mobile reveal-up">
+          <div
+            class="service-number"
+            style="font-size: 3rem; color: rgba(124, 106, 247, 0.15)"
+          >
+            02
+          </div>
+          <h3>Website Design &amp; UI/UX</h3>
+          <p>
+            Interfaces that guide users toward action — clean, purposeful, and
+            delightful on any device.
+          </p>
+          <div class="service-tags">
+            <span class="service-tag">UI/UX Design</span>
+            <span class="service-tag">Wireframing</span>
+            <span class="service-tag">Prototyping</span>
+          </div>
+        </div>
+        <div class="service-card-mobile reveal-up">
+          <div
+            class="service-number"
+            style="font-size: 3rem; color: rgba(124, 106, 247, 0.15)"
+          >
+            03
+          </div>
+          <h3>Branding</h3>
+          <p>
+            Cohesive visual identities that communicate who you are and why
+            you're different from the competition.
+          </p>
+          <div class="service-tags">
+            <span class="service-tag">Logo Design</span>
+            <span class="service-tag">Brand Identity</span>
+            <span class="service-tag">Brand Guidelines</span>
+          </div>
+        </div>
+        <div class="service-card-mobile reveal-up">
+          <div
+            class="service-number"
+            style="font-size: 3rem; color: rgba(124, 106, 247, 0.15)"
+          >
+            04
+          </div>
+          <h3>Digital Marketing</h3>
+          <p>
+            Campaigns that reach the right audience at the right moment — every
+            rupee working toward measurable ROI.
+          </p>
+          <div class="service-tags">
+            <span class="service-tag">Google Ads</span>
+            <span class="service-tag">Social Media</span>
+            <span class="service-tag">Content Strategy</span>
+          </div>
+        </div>
+        <div class="service-card-mobile reveal-up">
+          <div
+            class="service-number"
+            style="font-size: 3rem; color: rgba(124, 106, 247, 0.15)"
+          >
+            05
+          </div>
+          <h3>App Development</h3>
+          <p>
+            Mobile apps your customers actually use — cross-platform,
+            performance-focused, and ready to scale.
+          </p>
+          <div class="service-tags">
+            <span class="service-tag">iOS &amp; Android</span>
+            <span class="service-tag">React Native</span>
+            <span class="service-tag">MVP Dev</span>
+          </div>
+        </div>
+        <div class="service-card-mobile reveal-up">
+          <div
+            class="service-number"
+            style="font-size: 3rem; color: rgba(124, 106, 247, 0.15)"
+          >
+            06
+          </div>
+          <h3>Business Development Solutions</h3>
+          <p>
+            Custom software tools that automate workflows, reduce manual effort,
+            and accelerate your business growth.
+          </p>
+          <div class="service-tags">
+            <span class="service-tag">Process Automation</span>
+            <span class="service-tag">Custom Tools</span>
+            <span class="service-tag">Workflow Optimization</span>
+          </div>
+        </div>
+        <div class="service-card-mobile reveal-up">
+          <div
+            class="service-number"
+            style="font-size: 3rem; color: rgba(124, 106, 247, 0.15)"
+          >
+            07
+          </div>
+          <h3>SEO</h3>
+          <p>
+            Technical SEO, quality content, and authoritative link-building —
+            getting your business found by the right people.
+          </p>
+          <div class="service-tags">
+            <span class="service-tag">Technical SEO</span>
+            <span class="service-tag">Local SEO</span>
+            <span class="service-tag">Keyword Research</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════════
+  BUSINESS PHILOSOPHY STRIP
+══════════════════════════════════════════════════════════════════ -->
+    <section
+      id="biz-philosophy"
+      aria-label="Business Problem Solving Philosophy"
+    >
+      <div class="container">
+        <div class="philosophy-content">
+          <div class="philosophy-left">
+            <p class="eyebrow philosophy-eyebrow">How We Think</p>
+            <h2>We Turn Business Problems Into Competitive Advantages</h2>
+          </div>
+          <div class="philosophy-right">
+            <p>
+              Every business has friction — manual processes that eat up hours,
+              systems that don't talk to each other, and opportunities that slip
+              through because the tools aren't there. We don't just build
+              websites. We
+              <strong
+                >analyse the inefficiencies in your business and engineer
+                software solutions that remove them</strong
+              >.
+            </p>
+            <p>
+              Whether it's a custom converter tool that saves your print media
+              team hours of daily rework, or an e-commerce platform that puts
+              your products in front of thousands of buyers — our goal is always
+              the same:
+              <em
+                >reduce the time and effort your team spends on repetitive work,
+                so your business can grow faster.</em
+              >
+            </p>
+            <div class="philosophy-pillars">
+              <div class="philosophy-pillar">
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                Diagnose the real problem
+              </div>
+              <div class="philosophy-pillar">
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                Build the right tool
+              </div>
+              <div class="philosophy-pillar">
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                Measure the outcome
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════════
+  STATS BAR
+══════════════════════════════════════════════════════════════════ -->
+    <section id="stats" aria-label="Key statistics">
+      <div class="container">
+        <div class="stats-grid">
+          <!-- Stats populated by JS from config.js -->
+          <div class="stat-item">
+            <div class="stat-number">
+              <span class="countup-val">0</span
+              ><span class="stat-suffix">+</span>
+            </div>
+            <div class="stat-label">Years of Experience</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">
+              <span class="countup-val">0</span
+              ><span class="stat-suffix">+</span>
+            </div>
+            <div class="stat-label">Projects Delivered</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">
+              <span class="countup-val">0</span
+              ><span class="stat-suffix">+</span>
+            </div>
+            <div class="stat-label">Happy Clients</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">
+              <span class="countup-val">0</span
+              ><span class="stat-suffix"></span>
+            </div>
+            <div class="stat-label">Service Verticals</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════════
+  WORK / PROJECTS SECTION
+══════════════════════════════════════════════════════════════════ -->
+    <section
+      id="work"
+      class="section section--darker"
+      aria-label="Selected work"
+    >
+      <div class="container">
+        <div class="work-header section-reveal-heading">
+          <p class="eyebrow">Selected Work</p>
+          <h2 class="heading-xl">Building Digital Tools<br />That Perform.</h2>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Ritepack Industries (E-Commerce) — Featured -->
+          <article
+            class="project-card featured reveal-up"
+            id="project-ritepack"
+          >
+            <!-- Left: Preview (iframe for live site) -->
+            <div class="project-card-image">
+              <div class="project-iframe-wrap" style="display:flex; align-items:center; justify-content:center; background:#ffffff;">
+                <img
+                  src="assets/img/ritepacklogo.png"
+                  alt="Ritepack Industries Logo"
+                  style="width:80%; height:80%; object-fit:contain;"
+                  loading="lazy"
+                />
+              </div>
+              <div class="project-card-image-overlay"></div>
+            </div>
+
+            <!-- Right: Copy -->
+            <div
+              class="project-card-content"
+              style="background: var(--bg-card)"
+            >
+              <div>
+                <span class="project-tag">E-Commerce · Shopify</span>
+                <h3>Ritepack Industries</h3>
+                <p>
+                  Built a complete Shopify e-commerce store for Ritepack
+                  Industries — a packaging manufacturer in India. The solution
+                  moved their entire product catalogue online, enabling direct
+                  B2B orders, reducing phone-based order processing by over 60%,
+                  and giving the business a professional digital presence that
+                  competes with national-level suppliers.
+                </p>
+                <p style="color: var(--accent-2); font-weight: 600; margin-bottom: 8px;">
+                  Result: Online ordering channel live · Catalogue of 100+
+                  products digitised
+                </p>
+              </div>
+              <a
+                href="https://www.ritepackindustries.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+              >
+                View Live Site
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2: AksharShift / Millenium Varun (Business Tool) -->
+          <article
+            class="project-card biz-solution reveal-up"
+            id="project-aksharshift"
+          >
+            <div class="project-card-image">
+              <div class="project-iframe-wrap" style="display:flex; align-items:center; justify-content:center; background:#ffffff;">
+                <img
+                  src="assets/img/aksharshift2.png"
+                  alt="AksharShift Converter Preview"
+                  style="width:100%; height:100%; object-fit:cover;"
+                  loading="lazy"
+                />
+              </div>
+              <div class="project-card-image-overlay"></div>
+              <span class="biz-badge">Business Tool</span>
+            </div>
+            <div class="project-card-content">
+              <span class="project-tag">Business Solution · Print Media</span>
+              <h3>AksharShift — Millenium Varun Font Converter</h3>
+              <p>
+                A print media company in Thane, Mumbai was losing hours every
+                day manually re-typing Devanagari content between Unicode and
+                their proprietary Millenium Varun ASCII font format. I turned
+                this time-consuming manual process into a one-click browser tool
+                — <strong>AksharShift</strong>.
+              </p>
+              <p style="margin-bottom: 16px; color: var(--text-muted);">
+                The tool converts thousands of characters instantly, eliminating
+                manual transcription errors and saving the editorial team
+                several hours of rework daily.
+                <em
+                  >This is what I mean by turning business problems into
+                  software solutions.</em
+                >
+              </p>
+              <a
+                href="https://prafulrahate.github.io/MilleniumVarun/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+              >
+                Try the Tool Live
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- More Work CTA tile -->
+          <div
+            class="project-card reveal-up"
+            style="
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              min-height: 180px;
+              background: var(--bg-card);
+              border-style: dashed;
+            "
+          >
+            <div style="text-align: center; padding: 32px">
+              <p class="eyebrow" style="margin-bottom: 12px">More Projects</p>
+              <p
+                style="
+                  color: var(--text-muted);
+                  font-size: 0.875rem;
+                  margin-bottom: 20px;
+                "
+              >
+                <!-- [TODO] Add more portfolio items here -->
+                Portfolio growing — reach out to discuss your specific domain.
+              </p>
+              <a
+                href="#contact"
+                class="btn-primary"
+                style="font-size: 0.8rem; padding: 10px 22px"
+              >
+                Discuss Your Project
+              </a>
+            </div>
+          </div>
+        </div>
+        <!-- /projects-grid -->
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════════
+  BRANDS / CLIENTS MARQUEE
+══════════════════════════════════════════════════════════════════ -->
+    <section id="brands" aria-label="Clients and brands worked with">
+      <div class="brands-header section-reveal-heading container">
+        <p class="eyebrow">Trusted By</p>
+        <h2 class="heading-xl">Businesses We've Worked With</h2>
+      </div>
+
+      <!-- Row 1 (left scroll) -->
+      <div class="marquee-wrapper" style="margin-bottom: 16px">
+        <div class="marquee-track">
+          <!-- [TODO] Replace these with real client logo images -->
+          <div class="brand-tile">Ritepack</div>
+          <div class="brand-tile">Millenium</div>
+          <div class="brand-tile">Client Co.</div>
+          <div class="brand-tile">Brand Name</div>
+          <div class="brand-tile">Partner Inc</div>
+          <div class="brand-tile">Startup X</div>
+          <div class="brand-tile">Agency Y</div>
+          <div class="brand-tile">Firm Z</div>
+          <!-- Duplicates for seamless loop -->
+          <div class="brand-tile">Ritepack</div>
+          <div class="brand-tile">Millenium</div>
+          <div class="brand-tile">Client Co.</div>
+          <div class="brand-tile">Brand Name</div>
+          <div class="brand-tile">Partner Inc</div>
+          <div class="brand-tile">Startup X</div>
+          <div class="brand-tile">Agency Y</div>
+          <div class="brand-tile">Firm Z</div>
+        </div>
+      </div>
+
+      <!-- Row 2 (right scroll — reversed) -->
+      <div class="marquee-wrapper">
+        <div class="marquee-track reverse">
+          <div class="brand-tile">Solutions Co</div>
+          <div class="brand-tile">Print House</div>
+          <div class="brand-tile">E-Comm Store</div>
+          <div class="brand-tile">Healthcare Co</div>
+          <div class="brand-tile">Real Estate</div>
+          <div class="brand-tile">Edu Platform</div>
+          <div class="brand-tile">Fintech App</div>
+          <div class="brand-tile">Retail Brand</div>
+          <!-- Duplicates -->
+          <div class="brand-tile">Solutions Co</div>
+          <div class="brand-tile">Print House</div>
+          <div class="brand-tile">E-Comm Store</div>
+          <div class="brand-tile">Healthcare Co</div>
+          <div class="brand-tile">Real Estate</div>
+          <div class="brand-tile">Edu Platform</div>
+          <div class="brand-tile">Fintech App</div>
+          <div class="brand-tile">Retail Brand</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════════
+  TESTIMONIALS
+══════════════════════════════════════════════════════════════════ -->
+    <section
+      id="testimonials"
+      class="section section--dark"
+      aria-label="Client testimonials"
+    >
+      <div class="container">
+        <div class="testimonials-header section-reveal-heading">
+          <p class="eyebrow">Testimonials</p>
+          <h2 class="heading-xl">What Clients Say</h2>
+        </div>
+
+        <div class="testimonials-track">
+          <!-- [TODO] Replace with real testimonials -->
+          <div class="testimonial-card">
+            <span class="testimonial-quote-mark">"</span>
+            <div class="testimonial-stars">
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <polygon
+                  points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+                  fill="#fbbf24"
+                  stroke="#fbbf24"
+                  stroke-width="1"
+                />
+              </svg>
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <polygon
+                  points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+                  fill="#fbbf24"
+                  stroke="#fbbf24"
+                  stroke-width="1"
+                />
+              </svg>
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <polygon
+                  points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+                  fill="#fbbf24"
+                  stroke="#fbbf24"
+                  stroke-width="1"
+                />
+              </svg>
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <polygon
+                  points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+                  fill="#fbbf24"
+                  stroke="#fbbf24"
+                  stroke-width="1"
+                />
+              </svg>
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <polygon
+                  points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+                  fill="#fbbf24"
+                  stroke="#fbbf24"
+                  stroke-width="1"
+                />
+              </svg>
+            </div>
+            <p class="testimonial-text">
+              <!-- [TODO] Replace with real testimonial -->
+              "Praful didn't just build us a website — he understood our
+              business first. The e-commerce platform he delivered brought our
+              entire product range online in a way that genuinely converts
+              visitors into buyers."
+            </p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">R</div>
+              <div>
+                <div class="testimonial-name">
+                  <!-- [TODO] Client Name -->
+                  Client A
+                </div>
+                <div class="testimonial-company">Ritepack Industries</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <span class="testimonial-quote-mark">"</span>
+            <div class="testimonial-stars">
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <polygon
+                  points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+                  fill="#fbbf24"
+                  stroke="#fbbf24"
+                  stroke-width="1"
+                />
+              </svg>
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <polygon
+                  points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+                  fill="#fbbf24"
+                  stroke="#fbbf24"
+                  stroke-width="1"
+                />
+              </svg>
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <polygon
+                  points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+                  fill="#fbbf24"
+                  stroke="#fbbf24"
+                  stroke-width="1"
+                />
+              </svg>
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <polygon
+                  points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+                  fill="#fbbf24"
+                  stroke="#fbbf24"
+                  stroke-width="1"
+                />
+              </svg>
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <polygon
+                  points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+                  fill="#fbbf24"
+                  stroke="#fbbf24"
+                  stroke-width="1"
+                />
+              </svg>
+            </div>
+            <p class="testimonial-text">
+              <!-- [TODO] Replace with real testimonial -->
+              "The AksharShift tool completely changed how our editorial team
+              works. What used to take hours now takes seconds. Praful
+              understood our workflow deeply and delivered something we didn't
+              know we needed until we had it."
+            </p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">M</div>
+              <div>
+                <div class="testimonial-name">
+                  <!-- [TODO] Client Name -->
+                  Client B
+                </div>
+                <div class="testimonial-company">Print Media Co., Thane</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <span class="testimonial-quote-mark">"</span>
+            <div class="testimonial-stars">
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <polygon
+                  points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+                  fill="#fbbf24"
+                  stroke="#fbbf24"
+                  stroke-width="1"
+                />
+              </svg>
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <polygon
+                  points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+                  fill="#fbbf24"
+                  stroke="#fbbf24"
+                  stroke-width="1"
+                />
+              </svg>
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <polygon
+                  points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+                  fill="#fbbf24"
+                  stroke="#fbbf24"
+                  stroke-width="1"
+                />
+              </svg>
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <polygon
+                  points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+                  fill="#fbbf24"
+                  stroke="#fbbf24"
+                  stroke-width="1"
+                />
+              </svg>
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <polygon
+                  points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+                  fill="#fbbf24"
+                  stroke="#fbbf24"
+                  stroke-width="1"
+                />
+              </svg>
+            </div>
+            <p class="testimonial-text">
+              <!-- [TODO] Replace with real testimonial -->
+              "Praful is that rare consultant who thinks about your business
+              outcome first, not the technology. Our digital marketing results
+              improved significantly within 3 months. Clear communication,
+              on-time delivery, and honest advice throughout."
+            </p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">S</div>
+              <div>
+                <div class="testimonial-name">
+                  <!-- [TODO] Client Name -->
+                  Client C
+                </div>
+                <div class="testimonial-company">
+                  <!-- [TODO] Company -->
+                  SME Business
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- /testimonials-track -->
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════════
+  INDUSTRIES WE SERVE
+══════════════════════════════════════════════════════════════════ -->
+    <section
+      id="industries"
+      class="section section--darker"
+      aria-label="Industries served"
+    >
+      <div class="container">
+        <div class="industries-header section-reveal-heading">
+          <p class="eyebrow">Industries</p>
+          <h2 class="heading-xl">Industries We Serve</h2>
+        </div>
+
+        <div class="industries-grid">
+          <div class="industry-tile">
+            <div
+              class="industry-tile-bg"
+              style="
+                background-image: url(&quot;https://images.pexels.com/photos/5632380/pexels-photo-5632380.jpeg?auto=compress&cs=tinysrgb&w=800&quot;);
+              "
+            ></div>
+            <div class="industry-tile-overlay"></div>
+            <div class="industry-tile-content">
+              <div class="industry-icon">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="white"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"
+                  />
+                  <line x1="3" y1="6" x2="21" y2="6" />
+                  <path d="M16 10a4 4 0 0 1-8 0" />
+                </svg>
+              </div>
+              <h3>E-Commerce &amp; Retail</h3>
+            </div>
+          </div>
+
+          <div class="industry-tile">
+            <div
+              class="industry-tile-bg"
+              style="
+                background-image: url(&quot;https://images.pexels.com/photos/323780/pexels-photo-323780.jpeg?auto=compress&cs=tinysrgb&w=800&quot;);
+              "
+            ></div>
+            <div class="industry-tile-overlay"></div>
+            <div class="industry-tile-content">
+              <div class="industry-icon">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="white"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                  <polyline points="9 22 9 12 15 12 15 22" />
+                </svg>
+              </div>
+              <h3>Real Estate</h3>
+            </div>
+          </div>
+
+          <div class="industry-tile">
+            <div
+              class="industry-tile-bg"
+              style="
+                background-image: url(&quot;https://images.pexels.com/photos/356040/pexels-photo-356040.jpeg?auto=compress&cs=tinysrgb&w=800&quot;);
+              "
+            ></div>
+            <div class="industry-tile-overlay"></div>
+            <div class="industry-tile-content">
+              <div class="industry-icon">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="white"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+                </svg>
+              </div>
+              <h3>Healthcare &amp; Wellness</h3>
+            </div>
+          </div>
+
+          <div class="industry-tile">
+            <div
+              class="industry-tile-bg"
+              style="
+                background-image: url(&quot;https://images.pexels.com/photos/159775/library-la-trobe-study-students-159775.jpeg?auto=compress&cs=tinysrgb&w=800&quot;);
+              "
+            ></div>
+            <div class="industry-tile-overlay"></div>
+            <div class="industry-tile-content">
+              <div class="industry-icon">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="white"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                  <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+                </svg>
+              </div>
+              <h3>Education</h3>
+            </div>
+          </div>
+
+          <div class="industry-tile">
+            <div
+              class="industry-tile-bg"
+              style="
+                background-image: url(&quot;https://images.pexels.com/photos/1267357/pexels-photo-1267357.jpeg?auto=compress&cs=tinysrgb&w=800&quot;);
+              "
+            ></div>
+            <div class="industry-tile-overlay"></div>
+            <div class="industry-tile-content">
+              <div class="industry-icon">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="white"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M18 8h1a4 4 0 0 1 0 8h-1" />
+                  <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z" />
+                  <line x1="6" y1="1" x2="6" y2="4" />
+                  <line x1="10" y1="1" x2="10" y2="4" />
+                  <line x1="14" y1="1" x2="14" y2="4" />
+                </svg>
+              </div>
+              <h3>Hospitality &amp; Food</h3>
+            </div>
+          </div>
+
+          <div class="industry-tile">
+            <div
+              class="industry-tile-bg"
+              style="
+                background-image: url(&quot;https://images.pexels.com/photos/534216/pexels-photo-534216.jpeg?auto=compress&cs=tinysrgb&w=800&quot;);
+              "
+            ></div>
+            <div class="industry-tile-overlay"></div>
+            <div class="industry-tile-content">
+              <div class="industry-icon">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="white"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <line x1="12" y1="1" x2="12" y2="23" />
+                  <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+                </svg>
+              </div>
+              <h3>Finance &amp; Fintech</h3>
+            </div>
+          </div>
+        </div>
+        <!-- /industries-grid -->
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════════
+  TECH STACK
+══════════════════════════════════════════════════════════════════ -->
+    <section
+      id="tech"
+      class="section section--dark"
+      aria-label="Technology stack"
+    >
+      <div class="container">
+        <div class="tech-header section-reveal-heading">
+          <p class="eyebrow">Tools &amp; Technologies</p>
+          <h2 class="heading-xl">The Tech Stack We Rely On</h2>
+        </div>
+
+        <div class="tech-categories">
+          <div class="tech-category">
+            <div class="tech-category-label">Frontend</div>
+            <div class="tech-pills">
+              <span class="tech-pill"
+                ><span class="icon">⚛️</span>React.js</span
+              >
+              <span class="tech-pill"><span class="icon">🔺</span>Next.js</span>
+              <span class="tech-pill"
+                ><span class="icon">🌐</span>HTML5 / CSS3</span
+              >
+              <span class="tech-pill"><span class="icon">✨</span>GSAP</span>
+              <span class="tech-pill"
+                ><span class="icon">💨</span>Tailwind CSS</span
+              >
+              <span class="tech-pill"
+                ><span class="icon">📜</span>JavaScript ES6+</span
+              >
+            </div>
+          </div>
+
+          <div class="tech-category">
+            <div class="tech-category-label">Backend</div>
+            <div class="tech-pills">
+              <span class="tech-pill"><span class="icon">🟢</span>Node.js</span>
+              <span class="tech-pill"><span class="icon">🐍</span>PHP</span>
+              <span class="tech-pill"
+                ><span class="icon">⚡</span>Express.js</span
+              >
+              <span class="tech-pill"
+                ><span class="icon">🔥</span>Firebase</span
+              >
+              <span class="tech-pill"
+                ><span class="icon">🔗</span>REST APIs</span
+              >
+            </div>
+          </div>
+
+          <div class="tech-category">
+            <div class="tech-category-label">Database</div>
+            <div class="tech-pills">
+              <span class="tech-pill"><span class="icon">🍃</span>MongoDB</span>
+              <span class="tech-pill"><span class="icon">🐬</span>MySQL</span>
+              <span class="tech-pill"
+                ><span class="icon">🐘</span>PostgreSQL</span
+              >
+              <span class="tech-pill"
+                ><span class="icon">🔥</span>Firestore</span
+              >
+            </div>
+          </div>
+
+          <div class="tech-category">
+            <div class="tech-category-label">CMS &amp; E-Commerce</div>
+            <div class="tech-pills">
+              <span class="tech-pill"
+                ><span class="icon">🅆</span>WordPress</span
+              >
+              <span class="tech-pill"><span class="icon">🛒</span>Shopify</span>
+              <span class="tech-pill"><span class="icon">🖥️</span>Webflow</span>
+              <span class="tech-pill"
+                ><span class="icon">🌀</span>WooCommerce</span
+              >
+            </div>
+          </div>
+
+          <div class="tech-category">
+            <div class="tech-category-label">Mobile</div>
+            <div class="tech-pills">
+              <span class="tech-pill"
+                ><span class="icon">📱</span>React Native</span
+              >
+              <span class="tech-pill"><span class="icon">🐦</span>Flutter</span>
+              <span class="tech-pill"
+                ><span class="icon">🤖</span>Android Studio</span
+              >
+              <span class="tech-pill"
+                ><span class="icon">🍎</span>Xcode / Swift</span
+              >
+            </div>
+          </div>
+
+          <div class="tech-category">
+            <div class="tech-category-label">Cloud &amp; DevOps</div>
+            <div class="tech-pills">
+              <span class="tech-pill"><span class="icon">☁️</span>AWS</span>
+              <span class="tech-pill"
+                ><span class="icon">🔷</span>Google Cloud</span
+              >
+              <span class="tech-pill"><span class="icon">🐙</span>GitHub</span>
+              <span class="tech-pill"><span class="icon">🐳</span>Docker</span>
+              <span class="tech-pill"
+                ><span class="icon">🌐</span>Cloudflare</span
+              >
+            </div>
+          </div>
+        </div>
+        <!-- /tech-categories -->
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════════
+  FAQ
+══════════════════════════════════════════════════════════════════ -->
+    <section
+      id="faq"
+      class="section section--darker"
+      aria-label="Frequently asked questions"
+    >
+      <div class="container">
+        <div class="faq-header section-reveal-heading">
+          <p class="eyebrow">FAQ</p>
+          <h2 class="heading-xl">Common Questions</h2>
+        </div>
+
+        <div class="faq-list" role="list">
+          <div class="faq-item" role="listitem">
+            <button class="faq-question" aria-expanded="false">
+              What's your typical project process?
+              <span class="faq-icon" aria-hidden="true">
+                <svg
+                  width="14"
+                  height="14"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <line x1="12" y1="5" x2="12" y2="19" />
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                </svg>
+              </span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                We start with a discovery call to understand your business and
+                goals. From there we put together a detailed scope, timeline, and
+                cost estimate. Work happens in clear phases — design,
+                development, testing, and handover — with regular check-ins so
+                you're never in the dark about progress.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <button class="faq-question" aria-expanded="false">
+              How long does a website take to build?
+              <span class="faq-icon" aria-hidden="true">
+                <svg
+                  width="14"
+                  height="14"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <line x1="12" y1="5" x2="12" y2="19" />
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                </svg>
+              </span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                A standard business website typically takes 3–5 weeks. An
+                e-commerce store with complex catalogue and payment integration
+                takes 6–10 weeks. Custom apps and business software tools are
+                scoped individually. Timelines are agreed upfront and respected.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <button class="faq-question" aria-expanded="false">
+              Do you work with clients outside Mumbai / India?
+              <span class="faq-icon" aria-hidden="true">
+                <svg
+                  width="14"
+                  height="14"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <line x1="12" y1="5" x2="12" y2="19" />
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                </svg>
+              </span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Yes. Our client base spans India and international clients in the
+                UAE, UK, and the US. All communication and project management
+                happens smoothly over video calls, email, and shared project
+                tools — location is never a barrier.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <button class="faq-question" aria-expanded="false">
+              What's included after a project goes live?
+              <span class="faq-icon" aria-hidden="true">
+                <svg
+                  width="14"
+                  height="14"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <line x1="12" y1="5" x2="12" y2="19" />
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                </svg>
+              </span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Every project includes a 30-day post-launch support window for
+                bug fixes and minor adjustments at no extra charge. We also offer
+                ongoing maintenance retainers covering security updates,
+                performance monitoring, and content changes on a monthly basis.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <button class="faq-question" aria-expanded="false">
+              How do you handle revisions?
+              <span class="faq-icon" aria-hidden="true">
+                <svg
+                  width="14"
+                  height="14"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <line x1="12" y1="5" x2="12" y2="19" />
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                </svg>
+              </span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Each design phase includes 2 rounds of revisions. Additional
+                revisions beyond that are billed at an agreed hourly rate. We
+                share design mockups and prototypes before writing any code, so
+                we align on the look and feel before the build begins — this
+                keeps revision cycles short.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <button class="faq-question" aria-expanded="false">
+              Can you help if I already have a website that just needs
+              improving?
+              <span class="faq-icon" aria-hidden="true">
+                <svg
+                  width="14"
+                  height="14"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <line x1="12" y1="5" x2="12" y2="19" />
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                </svg>
+              </span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Absolutely. We do website audits, redesigns, speed optimisation,
+                SEO fixes, and conversion-rate improvements on existing sites.
+                Sometimes a full rebuild isn't needed — and we'll tell you
+                honestly if that's the case.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <button class="faq-question" aria-expanded="false">
+              How is your pricing structured?
+              <span class="faq-icon" aria-hidden="true">
+                <svg
+                  width="14"
+                  height="14"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <line x1="12" y1="5" x2="12" y2="19" />
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                </svg>
+              </span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Project-based fixed pricing for defined scopes — you know the
+                cost upfront, no surprise invoices. For ongoing work
+                (maintenance, marketing, SEO), we offer monthly retainers. We're
+                transparent about what's included and what costs extra before
+                any agreement is signed.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <button class="faq-question" aria-expanded="false">
+              What makes your team different from traditional agencies?
+              <span class="faq-icon" aria-hidden="true">
+                <svg
+                  width="14"
+                  height="14"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <line x1="12" y1="5" x2="12" y2="19" />
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                </svg>
+              </span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Unlike traditional agencies with layers of middlemen and account managers, you collaborate directly with our senior developers and designers. 5+ years of delivering high-performance digital products means we provide clear strategy, agile execution, and measurable outcomes with single-point accountability.
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- /faq-list -->
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════════
+  CONTACT CTA
+══════════════════════════════════════════════════════════════════ -->
+    <section id="contact" class="section section--dark" aria-label="Contact">
+      <div class="container">
+        <p class="eyebrow contact-eyebrow">Let's Work Together</p>
+        <h2 class="contact-headline heading-display">
+          Have a Project<br />
+          <span class="gradient-text">in Mind?</span>
+        </h2>
+        <p class="contact-sub">
+          Tell us what you're building. We'll tell you honestly how our team can help —
+          and whether we're the right fit for your goals.
+        </p>
+
+        <div class="contact-actions">
+          <a href="#" class="btn-primary" data-config="scheduleCall">
+            Schedule a Free Call
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path
+                d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2
+            2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6
+            l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"
+              />
+            </svg>
+          </a>
+          <a
+            href="mailto:hello@prafulrahate.com"
+            class="btn-outline"
+            data-config="email"
+          >
+            hello@prafulrahate.com
+          </a>
+        </div>
+
+        <div class="contact-info">
+          <div class="contact-info-item">
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            Mumbai, Maharashtra, India
+          </div>
+          <div class="contact-info-item">
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path
+                d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2
+            2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6
+            l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"
+              />
+            </svg>
+            <a href="tel:+91XXXXXXXXXX" data-config="phone">+91-XXXXXXXXXX</a>
+          </div>
+          <div class="contact-info-item">
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect width="20" height="16" x="2" y="4" rx="2" />
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+            </svg>
+            <a href="mailto:hello@prafulrahate.com" data-config="email"
+              >hello@prafulrahate.com</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════════
+  FOOTER
+══════════════════════════════════════════════════════════════════ -->
+    <footer id="footer" role="contentinfo">
+      <div class="container">
+        <div class="footer-grid">
+          <!-- Brand column -->
+          <div>
+            <div class="footer-brand-name">
+              <span
+                style="
+                  width: 8px;
+                  height: 8px;
+                  border-radius: 50%;
+                  background: var(--accent);
+                  display: inline-block;
+                "
+              ></span>
+              <span data-config="businessName">Praful Rahate</span>
+            </div>
+            <p class="footer-tagline">
+              Digital agency and software development team specialising in high-performance websites, custom software, branding, and ROI-driven marketing. Based in Mumbai, working globally.
+            </p>
+            <div class="footer-social">
+              <a
+                href="#"
+                data-config="social-linkedin"
+                aria-label="LinkedIn"
+                rel="noopener noreferrer"
+                target="_blank"
+              >
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+                  />
+                  <rect width="4" height="12" x="2" y="9" />
+                  <circle cx="4" cy="4" r="2" />
+                </svg>
+              </a>
+              <a
+                href="#"
+                data-config="social-instagram"
+                aria-label="Instagram"
+                rel="noopener noreferrer"
+                target="_blank"
+              >
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                </svg>
+              </a>
+              <a
+                href="#"
+                data-config="social-twitter"
+                aria-label="Twitter / X"
+                rel="noopener noreferrer"
+                target="_blank"
+              >
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"
+                  />
+                </svg>
+              </a>
+              <a
+                href="#"
+                data-config="social-github"
+                aria-label="GitHub"
+                rel="noopener noreferrer"
+                target="_blank"
+              >
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"
+                  />
+                  <path d="M9 18c-4.51 2-5-2-7-2" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick links -->
+          <div>
+            <div class="footer-col-title">Services</div>
+            <nav class="footer-links" aria-label="Footer service links">
+              <a href="#services">Website Development</a>
+              <a href="#services">UI/UX Design</a>
+              <a href="#services">Branding</a>
+              <a href="#services">Digital Marketing</a>
+              <a href="#services">App Development</a>
+              <a href="#services">Business Solutions</a>
+              <a href="#services">SEO</a>
+            </nav>
+          </div>
+
+          <!-- Site links -->
+          <div>
+            <div class="footer-col-title">Navigate</div>
+            <nav class="footer-links" aria-label="Footer navigation">
+              <a href="#hero">Home</a>
+              <a href="about.html">About Us</a>
+              <a href="#work">Work</a>
+              <a href="#industries">Industries</a>
+              <a href="#tech">Tech Stack</a>
+              <a href="#faq">FAQ</a>
+              <a href="#contact">Contact</a>
+            </nav>
+          </div>
+
+          <!-- Contact -->
+          <div>
+            <div class="footer-col-title">Get in Touch</div>
+            <div class="footer-contact-item">
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              Mumbai, Maharashtra, India
+            </div>
+            <div class="footer-contact-item">
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2
+              2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6
+              l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"
+                />
+              </svg>
+              <a href="tel:+91XXXXXXXXXX" data-config="phone">+91-XXXXXXXXXX</a>
+            </div>
+            <div class="footer-contact-item">
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect width="20" height="16" x="2" y="4" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+              <a href="mailto:hello@prafulrahate.com" data-config="email"
+                >hello@prafulrahate.com</a
+              >
+            </div>
+          </div>
+        </div>
+        <!-- /footer-grid -->
+
+        <div class="footer-bottom">
+          <p class="footer-copy">&copy; 2026 Praful Rahate. All rights reserved.</p>
+          <p class="footer-made">Made with ♥ in India 🇮🇳</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ══════════════════════════════════════════════════════════════
+  WHATSAPP FLOATING BUTTON
+══════════════════════════════════════════════════════════════════ -->
+    <a
+      href="https://wa.me/91XXXXXXXXXX"
+      class="whatsapp-btn"
+      data-config="whatsapp"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Chat with Praful Rahate on WhatsApp"
+    >
+      <div class="whatsapp-pulse" aria-hidden="true"></div>
+      <svg
+        width="28"
+        height="28"
+        viewBox="0 0 24 24"
+        fill="currentColor"
+        aria-hidden="true"
+      >
+        <path
+          d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"
+        />
+      </svg>
+    </a>
+
+    <!-- ══════════════════════════════════════════════════════════════
+  SCRIPTS
+══════════════════════════════════════════════════════════════════ -->
+    <script src="js/config.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.birds.min.js"></script>
+    <script>
+      VANTA.BIRDS({
+        el: "#hero-vanta",
+        mouseControls: true,
+        touchControls: true,
+        gyroControls: false,
+        minHeight: 200.00,
+        minWidth: 200.00,
+        scale: 1.00,
+        scaleMobile: 1.00,
+        backgroundColor: 0x09090f,
+        backgroundAlpha: 1.0,
+        color1: 0x7c6af7,
+        color2: 0x38bdf8,
+        birdSize: 1.20,
+        wingSpan: 26.00,
+        speedLimit: 4.00,
+        separation: 28.00,
+        alignment: 24.00,
+        cohesion: 24.00,
+        quantity: 3.50
+      });
+      
+      // Footer year
+      document.getElementById("footerYear").textContent =
+        new Date().getFullYear();
+    </script>
+  </body>
+</html>
